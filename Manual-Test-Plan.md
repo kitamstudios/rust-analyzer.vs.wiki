@@ -11,6 +11,7 @@
   - [ ] build / clean
   - [ ] build errors in error list
   - [ ] f5 breakpoints, ctrl+f5
+  - [ ] examples
   - [ ] properties -> arguments
   - [ ] add target to toml -> reflect on targets
   - [ ] intellisense
