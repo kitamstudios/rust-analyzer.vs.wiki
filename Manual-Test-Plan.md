@@ -1,0 +1,17 @@
+# setup
+
+- setup
+  - output in ra output window
+  - exception in appinsights
+
+- tests
+  - [ ] workspace, workbench
+  - [ ] startup items drop down
+  - [ ] right click menu items [build / debug / clean / set startup item]
+  - [ ] build / clean
+  - [ ] build errors in error list
+  - [ ] f5 breakpoints, ctrl+f5
+  - [ ] properties -> arguments
+  - [ ] add target to toml -> reflect on targets
+  - [ ] intellisense
+  - [ ] large open source projects
