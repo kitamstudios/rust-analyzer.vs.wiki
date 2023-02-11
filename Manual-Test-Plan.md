@@ -3,6 +3,7 @@
 - setup
   - output in ra output window
   - exception in appinsights
+  - run under debugger, enable all exception
 
 - tests
   - [ ] workspace, workbench
@@ -16,3 +17,5 @@
   - [ ] add target to toml -> reflect on targets
   - [ ] intellisense
   - [ ] large open source projects
+  - [ ] close folder and open new folder
+
