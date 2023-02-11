@@ -1,5 +1,3 @@
-# setup
-
 - setup
   - output in ra output window
   - exception in appinsights
@@ -8,6 +6,7 @@
 - tests
   - [ ] workspace, workbench
   - [ ] startup items drop down
+  - [ ] disable incompatible extensions
   - [ ] right click menu items [build / debug / clean / set startup item]
   - [ ] build / clean
   - [ ] build errors in error list
