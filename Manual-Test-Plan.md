@@ -4,6 +4,7 @@
   - run under debugger, enable all exception
 
 - tests
+  - [ ] remove pre-reqs from path and see error.
   - [ ] workspace, workbench
   - [ ] startup items drop down
   - [ ] disable incompatible extensions
