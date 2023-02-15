@@ -4,6 +4,7 @@
   - run under debugger, enable all exception
 
 - tests
+  - [ ] open plain .rs file
   - [ ] remove pre-reqs from path and see error.
   - [ ] crate, workspace, super workspace
   - [ ] startup items drop down
