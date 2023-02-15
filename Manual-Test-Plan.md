@@ -5,7 +5,7 @@
 
 - tests
   - [ ] remove pre-reqs from path and see error.
-  - [ ] workspace, workbench
+  - [ ] crate, workspace, super workspace
   - [ ] startup items drop down
   - [ ] disable incompatible extensions
   - [ ] right click menu items [build / debug / clean / set startup item]
