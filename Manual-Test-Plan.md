@@ -11,6 +11,7 @@
   - [ ] disable incompatible extensions
   - [ ] right click menu items [build / debug / clean / set startup item]
   - [ ] build / clean
+  - [ ] fmt / clippy => options => error navigation
   - [ ] build errors in error list
   - [ ] f5 breakpoints, ctrl+f5
   - [ ] examples - properties, debug, run, create new, delete
