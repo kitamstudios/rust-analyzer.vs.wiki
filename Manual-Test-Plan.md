@@ -10,10 +10,10 @@
   - [ ] startup items drop down
   - [ ] disable incompatible extensions
   - [ ] right click menu items [build / debug / clean / set startup item]
-  - [ ] build / clean
+  - [ ] build / clean, set environment
   - [ ] fmt / clippy => options => error navigation
   - [ ] build errors in error list
-  - [ ] f5 breakpoints, ctrl+f5
+  - [ ] f5 breakpoints, ctrl+f5, set environment, set command line
   - [ ] examples - properties, debug, run, create new, delete
   - [ ] properties -> arguments
   - [ ] add target to toml -> reflect on targets
