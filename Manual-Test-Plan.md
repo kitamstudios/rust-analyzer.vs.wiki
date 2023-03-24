@@ -20,4 +20,10 @@
   - [ ] intellisense
   - [ ] large open source projects
   - [ ] close folder and open new folder
+  - Settings
+    - [ ] Tools options is reflected
+    - [ ] Tools options is overridden
+  - Test Experience
+    - [ ] With rust stable, ensure discovery shows instructions to install nightly clearly.
+
 
